@@ -32,21 +32,3 @@
 **Quellen/Partner:**
 
 * Svenjas Mutter/Schule, in der sie lehrt
-
-
-***
-
-
-## Besprechungen:
-
-**27.05.**
-
-* LMS raussuchen
-* Theme raussuchen
-* Mindmaster Map machen
-* Ausarbeitung was in die verschiedenen Bereiche soll
-* Github Wiki
-
-
-
-
