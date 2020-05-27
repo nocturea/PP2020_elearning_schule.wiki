@@ -8,9 +8,9 @@
 
 ### Aufgabenverteilung: -tba-
 
-_Andrea_ - 
-_Katharina_ - 
-_Svenja_ - 
+* _Andrea_ - 
+* _Katharina_ - 
+* _Svenja_ - 
 
 **Status:**
 
