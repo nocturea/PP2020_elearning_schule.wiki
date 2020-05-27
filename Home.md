@@ -2,9 +2,9 @@
 
 ### Allgemeines:
 
-**Besprechungen:** ca. 1x wöchentlich
-**Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
-**Link Webseite:** -tba-
+* **Besprechungen:** ca. 1x wöchentlich
+* **Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
+* **Link Webseite:** -tba-
 
 ### Aufgabenverteilung: -tba-
 
