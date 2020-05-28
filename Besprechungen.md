@@ -7,3 +7,8 @@
 * Github Wiki
 
 ***
+
+## 28.05.
+
+* Entscheidung für das Theme und LMS getroffen
+* weiteres vorgehen: sobald Domains online sind.
