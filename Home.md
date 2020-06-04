@@ -4,6 +4,7 @@
 
 * **Besprechungen:** ca. 1x wöchentlich
 * **Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
+* **Google-Doc:** https://docs.google.com/document/d/1c0qxtaAlWZ5tLfDx4mh8yYpkFk4mYvsBsxFrh90VLrQ/edit
 * **Link Webseite:** -tba-
 
 ### Aufgabenverteilung: -tba-
