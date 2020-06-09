@@ -19,3 +19,29 @@
 
 * Vorstellung aktueller Stand bei Herr Roderus
 * Seite immer noch nicht aktiv, sowohl von Pina als auch von Svenja
+
+***
+
+## 09.06.
+
+- Seite jetzt Aktiv
+- Aufsetzen Wordpress/Alle als Entwickler hinzufügen --> http://www.homeschooling.svenja-w.de/
+- LearPress LMS Plugin installiert/Einrichtungsassistent durchgegangen
+- Theme installiert
+- Eventuelle weitere PlugIn's angeschaut
+- Beispielkurs erstellt/Bearbeitet
+- Einarbeitung in LearnPress
+- Roderus fragen wegen Trackbacks/Pingbacks
+- Überblick geschafft
+- https://thimpress.com/wordpress/learnpress/
+  - praktische PlugIns von LearnPress selber
+- erste Theme-Bearbeitungen
+  - Theme --> Sections --> Features = für Kategoriespezifische News
+  - Theme --> Sections --> Galerie = fürs runterladen von Klassenfotos/Klassenfahrt-Fotos evtl?
+- nächstes mal --> Prioritäten-Liste in MindMap
+- Planung Kurseitenübersicht/Hierarchie = Headerleiste --> Klassen --> Dropdown 1./2./3./4. --> Auswahl welche Klasse --> Fächerübersicht --> Auswahl Fach --> Lektionen/Quizzes
+- Suche --> Möglichkeit Seite mit Kursübersicht erstellen/finden
+
+***
+
+## -----
