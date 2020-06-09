@@ -40,7 +40,7 @@
   - Theme --> Sections --> Galerie = fürs runterladen von Klassenfotos/Klassenfahrt-Fotos evtl?
 - nächstes mal --> Prioritäten-Liste in MindMap
 - Planung Kurseitenübersicht/Hierarchie = Headerleiste --> Klassen --> Dropdown 1./2./3./4. --> Auswahl welche Klasse --> Fächerübersicht --> Auswahl Fach --> Lektionen/Quizzes
-- Suche --> Möglichkeit Seite mit Kursübersicht erstellen/finden
+- Fürs nächste mal: Sich mit den Plugins vertraut machen, vllt ein paar Kurse erstellen
 
 ***
 
