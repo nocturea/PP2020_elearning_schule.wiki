@@ -44,4 +44,19 @@
 
 ***
 
+## 23.06.
+
+- Unterteilungen in Klassen
+- Struktur Klassen Anlegen
+- "Image not Found" loswerden --> erledigt
+- Child Theme Generator
+- Farbe für jedes Klassenzimmer
+- allg. Farben bearbeiten
+- Bilder für Kurse (gleiche Kurse, gleiche Bilder)
+- kleinere Designänderungen --> erledigt
+- Logo von Schule --> erledigt
+- alles bisschen nach rechts --> erledigt
+- Seitenstruktur angepasst
+- Kalender implementiert (Kategorien?)
+
 ## -----
