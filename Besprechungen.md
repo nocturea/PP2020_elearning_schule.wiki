@@ -59,4 +59,17 @@
 - Seitenstruktur angepasst
 - Kalender implementiert (Kategorien?)
 
+***
+
+## 27.06.
+
+**- to do: Header anpassen wenn responsive wird, padding Startseite, Kurseite Style verbessern, Header-Grafiken, Kalender noch schöner machen**
+
+- Burgermenü-Button verschiedene Farben
+- auf den Klassenseiten nur Liste mit Events und auf Startseite dann ein Kalender mit allen Terminen?
+- Kalender Datumsanzeige evtl ändern
+- Kalender für Allgemein und die Klassen implementiert
+
+
+
 ## -----
