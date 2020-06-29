@@ -74,7 +74,7 @@
 
 ## 29.07.
 
-**- to do: Grafiken!, Button rechts?, Padding Kursseite, evtl Frage/Kursanzeige andere Farben, "Eingeschrieben" Anzeige + Text Kursseite so, dass nur "Eingeschrieben" da steht, "Artikel" in was anderes ändern, Kalender überarbeiten **
+**- to do: Grafiken!, Button rechts?, Padding Kursseite, evtl Frage/Kursanzeige andere Farben, "Eingeschrieben" Anzeige + Text Kursseite so, dass nur "Eingeschrieben" da steht, "Artikel" in was anderes ändern, Kalender überarbeiten, Login **
 - Style änderungen Schülerbereich
 - Kursbilder
 - Padding
