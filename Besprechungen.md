@@ -82,4 +82,9 @@
 - Dozent-Reiter entfernt
 - nochmal alles durchgehen was auffällt
 - Anleitung --> bei Lektionen Kommentare erlauben RAUS
+
 ## -----
+
+- Homeschooling raus, anderer Begriff
+- Artikel raus, anderer Begriff
+- allgemein Begriffe mal drübergucken
