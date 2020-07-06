@@ -95,7 +95,7 @@
 
 ## 06.07.
 
-- to-do: Kalender verfeinerung
+- to-do: Kalender verfeinerung, Forum Verfeinerung
 - statt Chat --> Forum
 - Anmeldeseite gestaltet und eingerichtet
 - Lehrer-Login im Footer --> IN DIE ANTLEITUNG
