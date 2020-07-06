@@ -95,7 +95,8 @@
 
 ## 06.07.
 
-- to-do: Kalender verfeinerung, Forum Verfeinerung
+- to-do: Kalender verfeinerung, Forum Verfeinerung, Erklärvideos testen in erste Klasse, 
+_Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/Kalender extra für Lehrer_
 - statt Chat --> Forum
 - Anmeldeseite gestaltet und eingerichtet
 - Lehrer-Login im Footer --> IN DIE ANTLEITUNG
