@@ -72,7 +72,7 @@
 
 ***
 
-## 29.07.
+## 29.06.
 
 **- to do: Grafiken!, Button rechts?, Padding Kursseite, evtl Frage/Kursanzeige andere Farben, "Eingeschrieben" Anzeige + Text Kursseite so, dass nur "Eingeschrieben" da steht, "Artikel" in was anderes ändern, Kalender überarbeiten, Login **
 - Style änderungen Schülerbereich
@@ -85,6 +85,26 @@
 
 ## -----
 
+## 30.06.
+
 - Homeschooling raus, anderer Begriff
 - Artikel raus, anderer Begriff
 - allgemein Begriffe mal drübergucken
+
+## -----
+
+## 06.07.
+
+- to-do: Kalender verfeinerung
+- statt Chat --> Forum
+- Anmeldeseite gestaltet und eingerichtet
+- Lehrer-Login im Footer --> IN DIE ANTLEITUNG
+- Kursautor ändern --> Je eine Lehrer für eine Klasse
+- News/Post Plugin eingerichtet für Eltern-Startseite
+
+
+**Roderus fragen:**
+- Namen/Wording
+- Homeschooling lassen in URL oder ändern?
+- Wie des mit dem Kurs aussieht
+- Chat ja/nein?
