@@ -109,3 +109,15 @@ _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/K
 - Homeschooling lassen in URL oder ändern?
 - Wie des mit dem Kurs aussieht
 - Chat ja/nein?
+
+## -----
+
+**To Dos: **
+- Forum gestalten
+- Dokumentation per Plugin
+- Wording mit Kursen
+- Gekaufte Kurse, Bestellungen weglassen
+- WordFence installieren
+- BackUp Ende
+- Grafiken 
+- Meeting mit Svenja Mama und Feedback-Runde
