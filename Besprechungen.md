@@ -99,12 +99,12 @@
 _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/Kalender extra für Lehrer_
 - statt Chat --> Forum
 - Anmeldeseite gestaltet und eingerichtet
-- Lehrer-Login im Footer --> IN DIE ANTLEITUNG
+- Lehrer-Login im Footer --> IN DIE ANLEITUNG
 - Kursautor ändern --> Je eine Lehrer für eine Klasse
 - News/Post Plugin eingerichtet für Eltern-Startseite
 
 
-**Roderus fragen:**
+**Fragen:**
 - Namen/Wording
 - Homeschooling lassen in URL oder ändern?
 - Wie des mit dem Kurs aussieht
