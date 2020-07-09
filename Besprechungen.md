@@ -112,7 +112,7 @@ _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/K
 
 ## -----
 
-**To Dos: **
+**To Dos:**
 - Forum gestalten
 - Dokumentation per Plugin
 - Wording mit Kursen
