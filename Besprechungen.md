@@ -116,7 +116,7 @@ _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/K
 - ~~Forum gestalten~~
 - ~~Dokumentation per Plugin~~ 
 - installiert, muss noch geschrieben werden
-**- Wording mit Kursen, Gekaufte Kurse, Bestellungen weglassen** VIER STUNDEN SAßEN WIR DARAN DAS WORDING ZU VERBESSERN, HABEN ES VERHAUEN UND DANN HAT EIN VERDAMMTES UPDATE ES WIEDER REPARIERT
+- **Wording mit Kursen, Gekaufte Kurse, Bestellungen weglassen** VIER STUNDEN SAßEN WIR DARAN DAS WORDING ZU VERBESSERN, HABEN ES VERHAUEN UND DANN HAT EIN VERDAMMTES UPDATE ES WIEDER REPARIERT
 - ~~Kurs/Test-Seite überarbeitet~~
 - ~~WordFence installieren und Scannen - passt alles soweit~~
 - BackUp Ende - zwischen-backups gemacht
