@@ -113,11 +113,17 @@ _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/K
 ## -----
 
 **To Dos:**
-- Forum gestalten
-- Dokumentation per Plugin
+- ~~Forum gestalten~~
+- ~~Dokumentation per Plugin~~ - installiert, muss noch geschrieben werden
 - Wording mit Kursen
 - Gekaufte Kurse, Bestellungen weglassen
 - WordFence installieren
 - BackUp Ende
 - Grafiken 
 - Meeting mit Svenja Mama und Feedback-Runde
+
+
+## -----
+
+- zu viele Übersetzungen im Forum, alles in Deutsch was uns auffällt, aber alle 800 Übersetzungen können wir nicht machen.
+
