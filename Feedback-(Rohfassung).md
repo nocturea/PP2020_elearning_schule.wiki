@@ -14,7 +14,12 @@
 * Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
 * Fächerübergreifende Tipps für Differenzierung der Schüler
 * News nicht auf die allgemeine Startseite → auf Startseite der einzelnen Klassen  nur News für die Kinder (Bücher sind angekommen, Zettel abgeben, Tüte mitbringen, ...) → allgemeine Startseite nur News, die alle Kinder betreffen
+* ganz großer Anmelde-Button auf der allgemeinen Startseite
 * Tests und Inhalte vervollständigen
 * Abstand Wöchentlich
+
+* Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
+
+* Man könnte auch einen Lehrerbereich machen ? 
 
 Ersetzen von Präsenzunterricht wie eine Homeschooling Woche und falls Präsenzunterriht ist, dann fungiert es als Ergänzung (Freiarbeit → Montag bekommt man eine Aufgabe und muss sie bis Freitag fertig machen. 
