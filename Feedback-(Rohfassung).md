@@ -12,6 +12,8 @@
 * evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
 * Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU)
 * Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
+* Fächerübergreifende Tipps für Differenzierung der Schüler
+* News nicht auf die allgemeine Startseite → auf Startseite der einzelnen Klassen  nur News für die Kinder (Bücher sind angekommen, Zettel abgeben, Tüte mitbringen, ...) → allgemeiner Startseite nur News die alle Kinder betreffen
 * Tests und Inhalte vervollständigen
 * Abstand Wöchentlich
 
