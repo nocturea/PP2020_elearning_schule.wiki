@@ -1,0 +1,18 @@
+## Frontend
+* Logo ist bei der GMS Rednitzhembach immer rechts oben → wenns nur für die Schule ist
+* Logo könnte ein bisschen größer sein 
+* brauchen wir eine Einverständniserklärung für das Schullogo?
+* Zeugnisse könnte man noch in den Kalender eintragen (weil Fixdatum)
+* man könnte Projekte eintragen (Plastikprojekt → 21.07, Gruppe B & 15.07, Gruppe A)
+* **Wording:** Lehrplan ≠ falscher Begriff → Besser: Arbeitsplan oder Lernplan
+* **Wording:** Artikel ≠ falscher Begriff → Besser: Bearbeitete Aufgaben
+* **Wording:** Kurse ≠ falscher Begriff → Besser: Fächer
+* **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
+* **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
+* evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
+* Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU)
+* Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
+* Tests und Inhalte vervollständigen
+* Abstand Wöchentlich
+
+Ersetzen von Präsenzunterricht wie eine Homeschooling Woche und falls Präsenzunterriht ist, dann fungiert es als Ergänzung (Freiarbeit → Montag bekommt man eine Aufgabe und muss sie bis Freitag fertig machen. 
