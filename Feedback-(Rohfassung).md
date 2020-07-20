@@ -6,7 +6,7 @@
 * man könnte Projekte eintragen (Plastikprojekt → 21.07, Gruppe B & 15.07, Gruppe A)
 * **Wording:** Lehrplan ≠ falscher Begriff → Besser: Arbeitsplan oder Lernplan
 * **Wording:** Artikel ≠ falscher Begriff → Besser: Bearbeitete Aufgaben
-* **Wording:** Kurse ≠ falscher Begriff → Besser: Fächer
+* **Wording:** **Kurse** ≠ falscher Begriff → Besser: Fächer
 * **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
 * **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
 * evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
@@ -17,9 +17,14 @@
 * ganz großer Anmelde-Button auf der allgemeinen Startseite
 * Tests und Inhalte vervollständigen
 * Abstand Wöchentlich
-
+* Kommentare unter Lektionen sogar hilfreich → bei Fragen und Hilfestellungen? Aber "Kommentar" ist missverständlich
 * Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
 
 * Man könnte auch einen Lehrerbereich machen ? 
 
 Ersetzen von Präsenzunterricht wie eine Homeschooling Woche und falls Präsenzunterriht ist, dann fungiert es als Ergänzung (Freiarbeit → Montag bekommt man eine Aufgabe und muss sie bis Freitag fertig machen. 
+
+* Prev Post & View Calendar → Wording
+* Verfasser bei Kalender-Events ist riesig!!
+
+* http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken **Wording**
