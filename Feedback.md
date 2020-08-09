@@ -1,22 +1,26 @@
 ## Frontend
 
 ### Logo
- - [ ] Logo ist bei der GMS Rednitzhembach immer rechts oben → wenns nur für diese Schule ist
+ - [ ] *Tipp:* Logo ist bei der GMS Rednitzhembach immer rechts oben → wenns nur für diese Schule ist
  - [x] Logo könnte ein bisschen größer sein 
- - [ ] brauchen wir eine Einverständniserklärung für das Schullogo? → *eig. nicht, da es nicht veröffentlicht wird?!*
+ - [x] brauchen wir eine Einverständniserklärung für das Schullogo? → *eig. nicht, da es ja erstmal nicht veröffentlicht wird?!*
 
 ### Kalender
- - [ ] Zeugnisse könnte man auch noch in den Kalender eintragen (weil Fixdatum)
- - [ ] man könnte Projekte eintragen (Plastikprojekt → 21.07, Gruppe B & 15.07, Gruppe A)
+ - [x] Zeugnisse könnte man auch noch in den Kalender eintragen (weil Fixdatum)
+ - [x] man könnte Projekte eintragen (Plastikprojekt)
 
 ### Wording
- - [ ] **Wording:** Lehrplan ≠ falscher Begriff → Besser: Arbeitsplan oder Lernplan
- - [ ] **Wording:** Artikel ≠ falscher Begriff → Besser: Bearbeitete Aufgaben
+ - [x] **Wording:** Lehrplan ≠ falscher Begriff → Besser: Arbeitsplan oder Lernplan
+ - [x] **Wording:** Artikel ≠ falscher Begriff → Besser: Aufgaben
  - [ ] **Wording:** **Kurse** ≠ falscher Begriff → Besser: Fächer
  - [ ] **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
- - [ ] **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
+ - [x] **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
  - [ ] **Wording:** http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
- - [ ] **Wording:** Prev Post & View Calendar
+ - [x] **Wording:** Prev Post → funktioniert aber noch nicht 
+ - [x] **Wording:** View Calendar → funktioniert aber noch nicht
+
+### CSS
+ - [ ] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
 
 ### LearnPress und e-Learning- UX/UI
  - [ ] evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
@@ -34,9 +38,8 @@
  - [ ] Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
 
 ### Anregungen
- - [ ] Man könnte auch einen Lehrerbereich machen ? 
+ - [ ] Lehrerbereich mit Forum, Planung, Kalender mit Konferenzen, ... etc. 
 
 ### Aufgabe unseres Projekts
 Ersetzen von Präsenzunterricht wie eine Homeschooling Woche und falls Präsenzunterricht ist, dann fungiert es als Ergänzung 
 (Freiarbeit → Montag bekommt man eine Aufgabe und muss sie bis Freitag fertig machen)
-
