@@ -1,6 +1,6 @@
 ## Frontend
  - [ ] Logo ist bei der GMS Rednitzhembach immer rechts oben → wenns nur für diese Schule ist
- - [ ] Logo könnte ein bisschen größer sein 
+ - [x] Logo könnte ein bisschen größer sein 
  - [ ] brauchen wir eine Einverständniserklärung für das Schullogo?
  - [ ] Zeugnisse könnte man noch in den Kalender eintragen (weil Fixdatum)
  - [ ] man könnte Projekte eintragen (Plastikprojekt → 21.07, Gruppe B & 15.07, Gruppe A)
