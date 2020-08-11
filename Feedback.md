@@ -34,7 +34,7 @@
 ### Startseiten UX/UI
  - [ ] News nicht auf die allgemeine Startseite → auf Startseite der einzelnen Klassen nur News für die Kinder (Bücher sind angekommen, Zettel abgeben, Tüte mitbringen, ...)
  - [ ] auf allgemeine Startseite: nur News, die alle Kinder betreffen
- - [ ] ganz großer Anmelde-Button auf der allgemeinen Startseite
+ - [x] ganz großer Anmelde-Button auf der allgemeinen Startseite -> ist da, aber nicht am richtigen Platz
  - [ ] Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
 
 ### Anregungen
