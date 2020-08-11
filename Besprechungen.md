@@ -120,7 +120,7 @@ _Checklisten-Tool, Sitzplan-Tool, Rektor/Konrektor-Rolle, Klassenbuch-Kalender/K
 - ~~Kurs/Test-Seite überarbeitet~~
 - ~~WordFence installieren und Scannen - passt alles soweit~~
 - BackUp Ende - zwischen-backups gemacht
-- Grafiken 
+- **Grafiken**
 - Meeting mit Svenja Mama und Feedback-Runde
 
 
