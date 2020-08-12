@@ -22,11 +22,11 @@
  - [x] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
 
 ### LearnPress und e-Learning- UX/UI
- - [x] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU) -> Struktur der Fächer macht jeder Lehrer anders
+ - [x] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU) -> Struktur der Fächer macht jeder Lehrer individuell
  - [x] Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung -> persönliche Präferenz der Lehrer
- - [ ] Fächerübergreifende Tipps für Differenzierung der Schüler
- - [ ] Abstand Wöchentlich
- - [ ] Kommentare unter Lektionen sogar hilfreich → bei Fragen und Hilfestellungen? Aber Wording: "Kommentar" ist missverständlich → eher "Fragen"
+ - [x] Fächerübergreifende Tipps für Differenzierung der Schüler -> siehe HSU 4. Klasse
+ - [x] Abstand Wöchentlich -> persönliche Präferenz der Lehrer
+ - [x] Kommentare unter Lektionen sogar hilfreich → bei Fragen und Hilfestellungen? Aber Wording: "Kommentar" ist missverständlich → eher "Fragen" -> bekanntes Problem mit Wording
 
 ### Startseiten UX/UI
  - [x] News nicht auf die allgemeine Startseite → auf Startseite der einzelnen Klassen nur News für die Kinder (Bücher sind angekommen, Zettel abgeben, Tüte mitbringen, ...)
