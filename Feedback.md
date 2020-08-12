@@ -22,7 +22,7 @@
  - [x] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
 
 ### LearnPress und e-Learning- UX/UI
- - [ ] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU)
+ - [x] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU) -> Struktur der Fächer macht jeder Lehrer anders
  - [ ] Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
  - [ ] Fächerübergreifende Tipps für Differenzierung der Schüler
  - [ ] Tests und Inhalte vervollständigen
