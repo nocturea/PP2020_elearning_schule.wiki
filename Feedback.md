@@ -23,9 +23,8 @@
 
 ### LearnPress und e-Learning- UX/UI
  - [x] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU) -> Struktur der Fächer macht jeder Lehrer anders
- - [ ] Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
+ - [x] Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung -> persönliche Präferenz der Lehrer
  - [ ] Fächerübergreifende Tipps für Differenzierung der Schüler
- - [ ] Tests und Inhalte vervollständigen
  - [ ] Abstand Wöchentlich
  - [ ] Kommentare unter Lektionen sogar hilfreich → bei Fragen und Hilfestellungen? Aber Wording: "Kommentar" ist missverständlich → eher "Fragen"
 
