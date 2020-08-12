@@ -22,7 +22,6 @@
  - [x] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
 
 ### LearnPress und e-Learning- UX/UI
- - [ ] evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
  - [ ] Umstrukturierung des Aufbaus der Lerneinheiten (siehe 4. Klasse HSU)
  - [ ] Rest der Kurse rausnehmen, Schüler können dann nur einen Lernblock sehen und für die Lehrer ist das Vorbereiten der Kurse möglich → Jahresplanung
  - [ ] Fächerübergreifende Tipps für Differenzierung der Schüler
@@ -37,7 +36,7 @@
  - [x] Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
 
 ### Anregungen
- - [ ] Lehrerbereich mit Forum, Planung, Kalender mit Konferenzen, ... etc. 
+ - Lehrerbereich mit Forum, Planung, Kalender mit Konferenzen, ... etc. 
 
 ### Aufgabe unseres Projekts
 Ersetzen von Präsenzunterricht wie eine Homeschooling Woche und falls Präsenzunterricht ist, dann fungiert es als Ergänzung 
