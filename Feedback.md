@@ -1,4 +1,4 @@
-## Frontend
+## Feedback von Lehrer
 
 ### Logo
  - [x] Logo könnte ein bisschen größer sein 
