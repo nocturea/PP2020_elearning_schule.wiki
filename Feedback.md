@@ -1,7 +1,6 @@
 ## Frontend
 
 ### Logo
- - [ ] *Tipp:* Logo ist bei der GMS Rednitzhembach immer rechts oben → wenns nur für diese Schule ist
  - [x] Logo könnte ein bisschen größer sein 
  - [x] brauchen wir eine Einverständniserklärung für das Schullogo? → *eig. nicht, da es ja erstmal nicht veröffentlicht wird?!*
 
@@ -12,8 +11,8 @@
 ### Wording
  - [x] **Wording:** Lehrplan ≠ falscher Begriff → Besser: Arbeitsplan oder Lernplan
  - [x] **Wording:** Artikel ≠ falscher Begriff → Besser: Aufgaben
- - [ ] **Wording:** **Kurse** ≠ falscher Begriff → Besser: Fächer
- - [ ] **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
+ - [x] **Wording:** **Kurse** ≠ falscher Begriff → Besser: Fächer
+ - [x] **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
  - [x] **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
  - [x] **Wording:** http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ -> ist geändert, aber Änderung ist nicht sichtbar
  - [x] **Wording:** Prev Post → ist geändert, aber Änderung ist nicht sichtbar
@@ -34,7 +33,7 @@
 ### Startseiten UX/UI
  - [ ] News nicht auf die allgemeine Startseite → auf Startseite der einzelnen Klassen nur News für die Kinder (Bücher sind angekommen, Zettel abgeben, Tüte mitbringen, ...)
  - [ ] auf allgemeine Startseite: nur News, die alle Kinder betreffen
- - [x] ganz großer Anmelde-Button auf der allgemeinen Startseite -> ist da, aber nicht am richtigen Platz
+ - [ ] ganz großer Anmelde-Button auf der allgemeinen Startseite -> ist da, aber nicht am richtigen Platz
  - [ ] Pinnwand bzw. News untereinander schreiben auf Startseite der Kinder
 
 ### Anregungen
