@@ -15,12 +15,12 @@
  - [ ] **Wording:** **Kurse** ≠ falscher Begriff → Besser: Fächer
  - [ ] **Wording:** Kursergebnisse ≠ falscher Begriff → Besser: Erreichte Ergebnisse (Kursergebnis vielleicht ganz weg?)
  - [x] **Wording:** Abgeschlossen ≠ falscher Begriff → Besser: erledigt oder fertig
- - [ ] **Wording:** http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
- - [x] **Wording:** Prev Post → funktioniert aber noch nicht 
- - [x] **Wording:** View Calendar → funktioniert aber noch nicht
+ - [x] **Wording:** http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ -> ist geändert, aber Änderung ist nicht sichtbar
+ - [x] **Wording:** Prev Post → ist geändert, aber Änderung ist nicht sichtbar
+ - [x] **Wording:** View Calendar → ist geändert, aber Änderung ist nicht sichtbar
 
 ### CSS
- - [ ] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
+ - [x] http://www.homeschooling.svenja-w.de/2020/06/27/lorem-ipsum-4/ !! angucken
 
 ### LearnPress und e-Learning- UX/UI
  - [ ] evtl. Kästchen zum Abhaken für die Kinder, ist aber kein MUSS
