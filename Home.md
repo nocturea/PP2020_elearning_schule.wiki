@@ -34,4 +34,4 @@
 **Quellen/Partner:**
 
 * Svenjas Mutter/Schule, in der sie lehrt
-* Quelle Bild: 
+* Quelle Bild: https://de.freepik.com/vektoren/schule%27%3ESchule
