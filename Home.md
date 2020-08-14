@@ -6,6 +6,7 @@
 * **Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
 * **Google-Doc:** https://docs.google.com/document/d/1c0qxtaAlWZ5tLfDx4mh8yYpkFk4mYvsBsxFrh90VLrQ/edit
 * **Link Webseite:** http://www.homeschooling.svenja-w.de/
+* **Link Webseite:** http://www.homeschooling.svenja-w.de/docs/einfuehrung/
 
 
 **Status:**
@@ -18,16 +19,19 @@
 * Plug-Ins eingerichtet
 * Feedback eingeholt
 * Anleitung angelegt
+* Webseite Responsive gemacht
 
 **Verwendete Techniken:**
 
 * _Organisierung:_ Github, Mindmaster, Discord für Meetings
 * _Programmierumgebung:_ Visual Studio Code
 * CMS: Wordpress
-* LMS: -tba-
+* LMS: LearnPress
+* Anleitung: WeDocs
 * HTML
 * CSS
 
 **Quellen/Partner:**
 
 * Svenjas Mutter/Schule, in der sie lehrt
+* Quelle Bild: 
