@@ -5,13 +5,8 @@
 * **Besprechungen:** ca. 1x wöchentlich
 * **Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
 * **Google-Doc:** https://docs.google.com/document/d/1c0qxtaAlWZ5tLfDx4mh8yYpkFk4mYvsBsxFrh90VLrQ/edit
-* **Link Webseite:** -tba-
+* **Link Webseite:** http://www.homeschooling.svenja-w.de/
 
-### Aufgabenverteilung: -tba-
-
-* _Andrea_ - 
-* _Katharina_ - 
-* _Svenja_ - 
 
 **Status:**
 
@@ -19,6 +14,10 @@
 * Vorgehensplanung
 * Themesuche
 * Inhaltsgestaltung
+* Lernpress angelegt und fertig gestellt
+* Plug-Ins eingerichtet
+* Feedback eingeholt
+* Anleitung angelegt
 
 **Verwendete Techniken:**
 
@@ -28,7 +27,6 @@
 * LMS: -tba-
 * HTML
 * CSS
-* PHP
 
 **Quellen/Partner:**
 
