@@ -6,7 +6,7 @@
 * **Mindmaster-Link:** https://www.mindmeister.com/1505730211?t=MYT177LQla#
 * **Google-Doc:** https://docs.google.com/document/d/1c0qxtaAlWZ5tLfDx4mh8yYpkFk4mYvsBsxFrh90VLrQ/edit
 * **Link Webseite:** http://www.homeschooling.svenja-w.de/
-* **Link Webseite:** http://www.homeschooling.svenja-w.de/docs/einfuehrung/
+* **Link Anleitung:** http://www.homeschooling.svenja-w.de/docs/einfuehrung/
 
 
 **Status:**
