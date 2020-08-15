@@ -1,13 +1,13 @@
 E-Learning Schule .................................................................................................................
-### Bezeichnung Projekt
+**Bezeichnung Projekt**
 Weber, Svenja, 150760 .............................................................................................................
-### Nachname, Vorname, Matrikelnr.
+**Nachname, Vorname, Matrikelnr.**
 Thiel, Andrea, 150075 .............................................................................................................
-### Nachname, Vorname, Matrikelnr
+**Nachname, Vorname, Matrikelnr**
 Peetz, Katharina, 150256 ..........................................................................................................
-### Nachname, Vorname, Matrikelnr.
+**Nachname, Vorname, Matrikelnr.**
 pina.peetz@gmail.com ..............................................................................................................
-### EMail-Adresse (für Rückfragen bei der Korrektur)
+**EMail-Adresse (für Rückfragen bei der Korrektur)**
 
-### Erklärung
+**Erklärung**
 Die angegebene Studienarbeit wurde ausschließlich von mir bzw. von den angegebenen Teammitgliedern angefertigt. Ich versichere, dass durch die vorgelegte Arbeit keine Nutzungsrechte Dritter verletzt werden und darin kein fremdes geistiges Eigentum widerrechtlich verwendet wurde. Soweit Materialien Dritter Verwendung fanden, wurde das ausschließlich mit den erforderlichen Genehmigungen und in Übereinstimmung mit dem geltenden Urheberrecht getan, die ggf. eingeholten Nutzungsrechte liegen in schriftlicher Form vor. Verwendete Materialien Dritter sind im Sourcecode sowie in der Dokumentation entsprechend gekennzeichnet. Alle weiteren verwendeten Hilfsmittel zur Realisierung der Studienarbeit sind in der Dokumentation angegeben.
