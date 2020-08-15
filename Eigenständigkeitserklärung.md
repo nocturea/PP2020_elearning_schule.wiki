@@ -1,10 +1,10 @@
-**Bezeichnung Projekt**
-E-Learning Schule 
-**Nachnamen, Vornamen, Matrikelnr.**
-Weber, Svenja, 150760
-Thiel, Andrea, 150075 
-Peetz, Katharina, 150256 
-**EMail-Adresse (für Rückfragen bei der Korrektur)**
+**Bezeichnung Projekt**<br>
+E-Learning Schule <br>
+**Nachnamen, Vornamen, Matrikelnr.**<br>
+Weber, Svenja, 150760<br>
+Thiel, Andrea, 150075 <br>
+Peetz, Katharina, 150256 <br>
+**EMail-Adresse (für Rückfragen bei der Korrektur)**<br>
 pina.peetz@gmail.com 
 
 **Erklärung**
